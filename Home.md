@@ -48,10 +48,38 @@ No dispongo del desglose del coste de cada uno de los elementos, pero el total n
 ## PROCESO:
 
 En primer lugar se cortan los perfiles en U a la medida necesaria evitando los tornillos de fijación de la estructura.
+![Perfil en U](https://github.com/Afuallapis/Proteccion-de-granizo-para-cubierta-de-patio-de-luces/blob/master/Imagenes/Perfil%20en%20U.jpg)
+
 Se diaponen sobre la estructura existente y se marcan sobre los mismos la posición de las varillas, hay que procurar que entre las varillas no se queden separadas mucha distancia, en mi caso las he situado cada 25 - 30 cm. aproximadamente.
+
 Una vez marcada la posición de las varillas, se perforan los orificios en los perfiles para que puedan introducirse las varillas.
+
 Hay que tener la precaución que en los perfiles del principio y del final de las varillas, el orificio solo se realiza en el lateral interno.
+
 Se cortan las varillas a la medida necesaria y se introducen en los perfiles.
+![Varilla 8mm.](https://github.com/Afuallapis/Proteccion-de-granizo-para-cubierta-de-patio-de-luces/blob/master/Imagenes/Varilla%208mm.jpg)
+
+En mi caso no encontré varillas suficientemente largas, por lo que usé mi impresora 3D para realizar unas uniones con PETG.
+![Uniones varillas](https://github.com/Afuallapis/Proteccion-de-granizo-para-cubierta-de-patio-de-luces/blob/master/Imagenes/Uniones%20varillas.jpg)
+
+Estas piezas se introducen en el extremo de una varilla para unirla a otra.
+![Union varilla](https://github.com/Afuallapis/Proteccion-de-granizo-para-cubierta-de-patio-de-luces/blob/master/Imagenes/Union%20varilla.jpg)
+
+Para no perder rigidez en las varillas, hice coincidir la unión en el centro de uno de los perfiles.
+![Detalle union](https://github.com/Afuallapis/Proteccion-de-granizo-para-cubierta-de-patio-de-luces/blob/master/Imagenes/Detalle%20union.jpg)
+
 Se situa el conjunto sobre la estructura de la cubierta y se procede a fijar los perfiles a la misma con lor tornillos autotaladrantes.
+![Montaje 1](https://github.com/Afuallapis/Proteccion-de-granizo-para-cubierta-de-patio-de-luces/blob/master/Imagenes/Montaje%201.jpg)
+
+![Montaje 2](https://github.com/Afuallapis/Proteccion-de-granizo-para-cubierta-de-patio-de-luces/blob/master/Imagenes/Montaje%202.jpg)
+
+![Montaje 3](https://github.com/Afuallapis/Proteccion-de-granizo-para-cubierta-de-patio-de-luces/blob/master/Imagenes/Montaje%203.jpg)
+
+![Montaje 4](https://github.com/Afuallapis/Proteccion-de-granizo-para-cubierta-de-patio-de-luces/blob/master/Imagenes/Montaje%204.jpg)
+
 Una vez fijada la estructura, se extiende sobre la misma la malla metálica y se fija a las varillas con el alambre.
 Hay que procurar que la malla quede bien fijada y lijetamente tensa.
+
+![Malla](https://github.com/Afuallapis/Proteccion-de-granizo-para-cubierta-de-patio-de-luces/blob/master/Imagenes/Detalle%20malla.jpg)
+
+![Montaje 5](https://github.com/Afuallapis/Proteccion-de-granizo-para-cubierta-de-patio-de-luces/blob/master/Imagenes/Montaje%205.jpg)
