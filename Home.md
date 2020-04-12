@@ -8,10 +8,12 @@ Vivo en la zona de levante, en una pequeña ciudad, y mi vivienda tiene la típi
 En mi caso este patio de luces está protegido cubierto con una serie de paneles de policarbonato sujetos con una estructura de perfiles de aluminio.
 Aunque en la zona de levante solemos tener muchos días de sol y las borrascas que provienen del oeste o nor-oeste de la peninsula llegan ya muy debilitadas o son desviadas por las características gelógicas de la comarca, esta misma geología provoca que las tormentas que vienen del Mediterraneo, se concentren sobre nuestra zona provocando las temidas gotas frías (DANAS).
 Un par de veces al año solemos sufrir estas intensas tormentas y uno de los mayores peligros (por los destrozos que puede ocasionar) es el granizo.
-Tras la última tormenta decidí realizar una estructura que protegiera la cubierta del patio de luces pero sin reducir la entrada de luz por la misma.
+Tras la última tormenta me decidí realizar una estructura que protegiera la cubierta del patio de luces pero sin reducir la entrada de luz por la misma.
 
 
 ## ESTRUCTURA:
+
+![Estructura](https://github.com/Afuallapis/Proteccion-de-granizo-para-cubierta-de-patio-de-luces/blob/master/Imagenes/Estado inicial.jpg)
 
 Tras revisar la estructura de la cubierta pensé que forma más facil de fijar la estructura sería sobre los mismos perfiles de aluminio que fijan los paneles de policarbonato, usando perfiles en U, que a su vezsirvieran de fijación a una serie de varillas transversales, sobre las que podría anclar una malla metálica que actuaría como amortiguación en el caso de que granice y protegiendo a los paneles de policarbonato de fuertes golpes que pudieran agujerearlos.
 
