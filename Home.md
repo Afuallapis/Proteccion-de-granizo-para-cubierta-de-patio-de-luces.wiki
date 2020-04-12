@@ -68,7 +68,7 @@ Estas piezas se introducen en el extremo de una varilla para unirla a otra.
 Para no perder rigidez en las varillas, hice coincidir la unión en el centro de uno de los perfiles.
 ![Detalle union](https://github.com/Afuallapis/Proteccion-de-granizo-para-cubierta-de-patio-de-luces/blob/master/Imagenes/Detalle%20union.jpg)
 
-Se situa el conjunto sobre la estructura de la cubierta y se procede a fijar los perfiles a la misma con lor tornillos autotaladrantes.
+Se situa el conjunto sobre la estructura de la cubierta y se procede a fijar los perfiles a la misma con los tornillos autotaladrantes.
 ![Montaje 1](https://github.com/Afuallapis/Proteccion-de-granizo-para-cubierta-de-patio-de-luces/blob/master/Imagenes/Montaje%201.jpg)
 
 ![Montaje 2](https://github.com/Afuallapis/Proteccion-de-granizo-para-cubierta-de-patio-de-luces/blob/master/Imagenes/Montaje%202.jpg)
