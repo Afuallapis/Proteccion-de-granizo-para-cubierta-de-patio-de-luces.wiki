@@ -23,7 +23,7 @@ En primer lugar dibuje la cubierta en Freecad para calcular todos los materiales
 No dispongo del desglose del coste de cada uno de los elementos, pero el total no llegó a 150 €, y seguro que buscando bien en todos los distribuidores de materiales se podría reducir el coste.
 
 - Perfiles en U de aluminio tratado para exterior de 19x19 mm. x 15 m.
-- Tornillos rosca-chapa con junta de neopreno que quepan dentro del perfil en U x 65 Uds.
+- Tornillos autotaladrantes con junta de neopreno que quepan dentro del perfil en U x 65 Uds.
 - Varillas de acero inoxidable de 8 mm de diámetro x 3 m. x 12 Uds.
 - Malla metálica de acero (tamaño de agujero 13 mm.) x 10 m2.
 - Alambre de acero.
@@ -40,3 +40,11 @@ No dispongo del desglose del coste de cada uno de los elementos, pero el total n
 
 ## PROCESO:
 
+En primer lugar se cortan los perfiles en U a la medida necesaria evitando los tornillos de fijación de la estructura.
+Se diaponen sobre la estructura existente y se marcan sobre los mismos la posición de las varillas, hay que procurar que entre las varillas no se queden separadas mucha distancia, en mi caso las he situado cada 25 - 30 cm. aproximadamente.
+Una vez marcada la posición de las varillas, se perforan los orificios en los perfiles para que puedan introducirse las varillas.
+Hay que tener la precaución que en los perfiles del principio y del final de las varillas, el orificio solo se realiza en el lateral interno.
+Se cortan las varillas a la medida necesaria y se introducen en los perfiles.
+Se situa el conjunto sobre la estructura de la cubierta y se procede a fijar los perfiles a la misma con lor tornillos autotaladrantes.
+Una vez fijada la estructura, se extiende sobre la misma la malla metálica y se fija a las varillas con el alambre.
+Hay que procurar que la malla quede bien fijada y lijetamente tensa.
