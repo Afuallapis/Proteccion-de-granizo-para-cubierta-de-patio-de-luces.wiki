@@ -13,13 +13,17 @@ Tras la última tormenta me decidí realizar una estructura que protegiera la cu
 
 ## ESTRUCTURA:
 
-![Estructura](https://github.com/Afuallapis/Proteccion-de-granizo-para-cubierta-de-patio-de-luces/blob/master/Imagenes/Estado inicial.jpg)
+![Estado Inicial](https://github.com/Afuallapis/Proteccion-de-granizo-para-cubierta-de-patio-de-luces/blob/master/Imagenes/Estado%20inicial.jpg)
 
 Tras revisar la estructura de la cubierta pensé que forma más facil de fijar la estructura sería sobre los mismos perfiles de aluminio que fijan los paneles de policarbonato, usando perfiles en U, que a su vezsirvieran de fijación a una serie de varillas transversales, sobre las que podría anclar una malla metálica que actuaría como amortiguación en el caso de que granice y protegiendo a los paneles de policarbonato de fuertes golpes que pudieran agujerearlos.
+
+![Detalle Estructura](https://github.com/Afuallapis/Proteccion-de-granizo-para-cubierta-de-patio-de-luces/blob/master/Imagenes/Detalle%20estructura.jpg)
 
 La cubierta tiene unas dimensiones de 280 cm. de profundidad x 276 cm. de ancho.
 
 En primer lugar dibuje la cubierta en Freecad para calcular todos los materiales que iba a necesitar y realizar un croquis básico de la estructura.
+
+![Cubierta](https://github.com/Afuallapis/Proteccion-de-granizo-para-cubierta-de-patio-de-luces/blob/master/Imagenes/Cubierta.jpg)
 
 ## MATERIALES:
 
