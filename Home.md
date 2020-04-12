@@ -15,7 +15,7 @@ Tras la última tormenta me decidí realizar una estructura que protegiera la cu
 
 ![Estado Inicial](https://github.com/Afuallapis/Proteccion-de-granizo-para-cubierta-de-patio-de-luces/blob/master/Imagenes/Estado%20inicial.jpg)
 
-Tras revisar la estructura de la cubierta pensé que forma más facil de fijar la estructura sería sobre los mismos perfiles de aluminio que fijan los paneles de policarbonato, usando perfiles en U, que a su vezsirvieran de fijación a una serie de varillas transversales, sobre las que podría anclar una malla metálica que actuaría como amortiguación en el caso de que granice y protegiendo a los paneles de policarbonato de fuertes golpes que pudieran agujerearlos.
+Tras revisar la estructura de la cubierta pensé que forma más facil de fijar la estructura sería sobre los mismos perfiles de aluminio que fijan los paneles de policarbonato, usando perfiles en U, que a su vez sirvieran de soporte a una serie de varillas transversales, sobre las que podría anclar una malla metálica que actuaría como amortiguación en el caso de que granice y protegiendo a los paneles de policarbonato de fuertes golpes que pudieran agujerearlos.
 
 ![Detalle Estructura](https://github.com/Afuallapis/Proteccion-de-granizo-para-cubierta-de-patio-de-luces/blob/master/Imagenes/Detalle%20estructura.jpg)
 
@@ -40,7 +40,7 @@ No dispongo del desglose del coste de cada uno de los elementos, pero el total n
 
 - Taladro.
 - Broca para metal de 8mm.
-- Adaptador para los tornillos rosca-chapa
+- Adaptador para los tornillos autotaladrantes
 - Sierra para metal
 - Alicates
 
