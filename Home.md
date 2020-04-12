@@ -1,5 +1,6 @@
 # ESTRUCTURA DE PROTECCIÓN CONTRA EL GRANIZO PARA LA CUBIERTA DEL PATIO DE LUCES DE UNA VIVIENDA.
 
+![Estructura](https://github.com/Afuallapis/Proteccion-de-granizo-para-cubierta-de-patio-de-luces/blob/master/Imagenes/Estructura.jpg)
 
 ## INTRODUCCIÓN:
 
